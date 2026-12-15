@@ -1,1 +1,0 @@
-# makefun-desk-rego-entry
